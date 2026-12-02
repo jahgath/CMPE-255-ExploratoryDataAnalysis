@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+log_price/
+load/
+.DS_Store
+# large/unused Kaggle files (re-download with the commands in the README)
+part1_timeseries_energy/data/pjm_hourly_est.csv
+part1_timeseries_energy/data/est_hourly.paruqet

@@ -1,0 +1,7 @@
+model,MAE (MW),RMSE (MW),MAPE %,fit_sec
+LightGBM (manual),1837.339,2493.635,5.78,7.171
+Auto_ViML (CatBoost),1913.11,2611.276,6.025,19.637
+Ridge,1983.78,2657.288,6.301,0.411
+Auto_ViML (RandomForest),2011.384,2639.492,6.452,359.137
+Naive: same hour yesterday,2313.303,3153.383,7.362,
+Seasonal naive: same hour last week,3481.854,4747.5,10.917,

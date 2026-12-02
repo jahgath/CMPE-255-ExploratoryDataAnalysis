@@ -1,0 +1,19 @@
+# Python 3.11. autoviml needs old pins -> keep pandas<2.2, numpy<2, ipython<8.13
+autoviml==0.2.2
+pandas==2.1.4
+numpy==1.26.4
+scikit-learn==1.5.2
+ipython==8.12.3
+matplotlib
+seaborn
+statsmodels
+lightgbm
+catboost
+ydata-profiling
+sweetviz
+scipy
+kaggle
+jupyter
+nbconvert
+ipykernel
+setuptools<81
