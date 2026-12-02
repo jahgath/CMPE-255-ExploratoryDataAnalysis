@@ -2,12 +2,12 @@
 
 SJSU CMPE 255 · Fall 2026. All notebooks are **executed** (outputs saved). Code was written with a coding agent (Claude Code); every step is explained in the notebooks' markdown cells.
 
-## 🎥 Video walkthroughs (code walkthrough + user journey, ≤5 min each)
+## 🎥 Video walkthroughs (code walkthrough + user journey, ≤5 min each; hosted on Google Drive)
 | Assignment | Video |
 |---|---|
-| Part 1(i) Tabular – NYC Airbnb | **TODO: paste YouTube link** |
-| Part 1(ii) Time series – PJM energy | **TODO: paste YouTube link** |
-| Part 2 Agentic EDA – Melbourne housing | **TODO: paste YouTube link** |
+| Part 1(i) Tabular – NYC Airbnb | [▶ Watch video](https://drive.google.com/file/d/16SFea7OADSkW9Wo2aI04VHpwc40ORcYE/view?usp=sharing) |
+| Part 1(ii) Time series – PJM energy | [▶ Watch video](https://drive.google.com/file/d/1H3FTV_oc-l7CcH1BNgMXrRqaslPBIu0t/view?usp=sharing) |
+| Part 2 Agentic EDA – Melbourne housing | [▶ Watch video](https://drive.google.com/file/d/1hjmvFEdmXH3lDD6tN26DRMTPloK0grl3/view?usp=sharing) |
 
 Read-aloud scripts: [VIDEO_GUIDE.md](VIDEO_GUIDE.md).
 
